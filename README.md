@@ -38,21 +38,8 @@ src/main/java/com/yolpactli/
 sql/                      <- scripts de base de datos
 ```
 
-## Subir a GitHub
-
-```bash
-cd yolpactli-backend
-git init
-git add .
-git commit -m "Proyecto YOLPACTLI: modelo, DAO, menu de consola"
-git branch -M main
-git remote add origin https://github.com/<usuario-o-equipo>/yolpactli.git
-git push -u origin main
-```
-
-Agreguen a todos los integrantes del equipo como colaboradores del repositorio
-(Settings → Collaborators) para que quede registrado quién participó.
-
 ## Integrantes del equipo
-
-- (completar antes de entregar)
+CUEVAS SANCHEZ AARON
+MARTINEZ DIAGO ANGELA DARIANA
+MIRANDA ARIAS PEDRO
+TORRES HUITRON BRISA 
